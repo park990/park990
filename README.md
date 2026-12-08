@@ -25,8 +25,7 @@
 ## 🧭 Currently
 
 ```yaml
-🔬 StructVerify-Lab : 범용 수치 팩트체크 플랫폼 백엔드 + LLM 파이프라인 (멋쟁이사자)
-📱 Booming         : Flutter + Spring Boot 모바일 AI 대화 코칭 커뮤니티
+🏙 재개발 스캐너    : 서울 재개발 분석 서비스 — 사이드 프로젝트, 1인 개발 (비공개 저장소)
 🤗 HuggingFace     : park990/hihi_model — DocRED ATLOP+DREEAM 공개
 ```
 
@@ -109,27 +108,30 @@
 
 ## 🤖 AI Projects
 
-### 🔬 [StructVerify-Lab](https://github.com/orgs/2026-StructVerify-Lab/repositories) &nbsp;·&nbsp; <sub>Clabi · 2026.04 ~ NOW · 4명 팀</sub>
+### 🔬 [StructVerify-Lab](https://github.com/2026-StructVerify-Lab/structverify) &nbsp;·&nbsp; <sub>Clabi · 2026.04 ~ 08 · 4명 팀 · 멋쟁이사자처럼 NLP 과정 최우수상</sub>
 
 > 범용 수치 팩트체크 플랫폼 · 도메인에 관계없이 문서 내 수치 주장을 LLM으로 추출하고 KOSIS 통계와 비교 판정
 
-- 초기 파이프라인 전체를 단일 스크립트로 직접 구현 (입력 → Claim Detection → Schema Induction → Verification → Explanation)
+- 담당: 데이터 레이어, runtime 검증 병렬화, LLM 클라이언트 안정화, 검증 판단 (8개 모듈)
+- 초기 baseline 파이프라인 구현 (`tools/factcheck_test` v3~v7)
 - **EAV+parent_path** 계층 구조 기반 도메인 비의존적 스키마 설계 (4테이블)
-- 4개 LLM 모듈 프롬프트 엔지니어링 — `claim_detector` / `schema_inductor` / `explainer` / `llm_client`
-- **KOSIS 262,783건** 카탈로그 마이그레이션 + 영아/UN/IMF 오매칭 차단 필터링
-- GitHub Actions CI/CD + AWS EC2 (nginx + pm2) 배포
+- **KOSIS 262,783건** 카탈로그 적재 + 표 매칭 필터 4종 (국제기구 · 장래추계 · 해외 지역 · 세부 대상)
+- runtime 검증 병렬화 (`asyncio.gather` + Semaphore 3), HCX 429 지수 백오프
+- 수치 판정은 verifier의 결정론적 코드로 고정, LLM은 설명만
+- GitHub Actions CI/CD + AWS EC2 (nginx + pm2) 배포 · [내 커밋 보기](https://github.com/2026-StructVerify-Lab/structverify/commits?author=park990)
 
 `NCP HCX` &nbsp;·&nbsp; `Pydantic` &nbsp;·&nbsp; `PostgreSQL+pgvector` &nbsp;·&nbsp; `Docker` &nbsp;·&nbsp; `AWS EC2`
 
 <br>
 
-### 🧠 [Text2Graph](https://github.com/yeseul-kim01/2026-Text2Graph) &nbsp;·&nbsp; <sub>2026.03~04 · 5명 팀 · Stage 2 단독 담당</sub>
+### 🧠 [Text2Graph](https://github.com/yeseul-kim01/2026-Text2Graph) &nbsp;·&nbsp; <sub>2026.04 · 4명 팀 · Stage 2 (ATLOP + DREEAM) 담당</sub>
 
 > Document-level Relation Extraction — DocRED 데이터셋 기반 ATLOP+DREEAM 학습  
 > 🤗 **모델 공개**: [park990/hihi_model](https://huggingface.co/park990/hihi_model)
 
-- 평가 코드의 **Adaptive Threshold 무시 버그** 발견 및 수정 → **F1 56.64% → 60.71% (+4.07pt)**
-- ATLOP Loss 구현 오류 수정 (BCE+concat → 논문 원본 Ranking Loss)
+- 구현 오류 두 곳 수정 → **Dev F1 56.64% → 59.25% (+2.61pt)**
+  - 평가 단계에서 학습된 **Adaptive Threshold가 무시되던 버그** 수정
+  - ATLOP Loss 구현 오류 수정 (BCE+concat → 논문 원본 Ranking Loss)
 - dev 998개 문서 추론 → 10,494개 triple 생성, NetworkX 기반 KG 시각화
 - 관계별 정성 분석 — 명시적 관계 80\~90% vs 상식 추론 관계 0\~12.5%
 
@@ -139,7 +141,7 @@
 
 ## 💻 Full-Stack Projects
 
-### 📱 Booming &nbsp;·&nbsp; <sub>2025.11 ~ NOW · 3명 팀</sub>
+### 📱 Booming &nbsp;·&nbsp; <sub>2025.11 ~ 2026.01 · 2명 팀 · 팀이 흩어져 중단</sub>
 
 > AI 대화 코칭 커뮤니티 (모바일 풀스택)
 
