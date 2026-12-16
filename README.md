@@ -90,7 +90,7 @@
 </tr>
 <tr>
 <td valign="top">
-<b>Booming</b><br>
+<b><a href="https://github.com/park990/teamJ">Booming</a></b><br>
 <sub>AI 대화 코칭 커뮤니티(모바일)<br>2025.11 ~ 2026.01, 2인 팀</sub>
 </td>
 <td valign="top">WebSocket(STOMP) 실시간 채팅 서버를 설계하고 Flutter Riverpod으로 모바일 화면을 만들었습니다. Spring Security와 JWT, Redis로 인증을 구축했고 Refresh Token은 flutter_secure_storage로 관리했습니다. 팀이 흩어져 중단했습니다.</td>
