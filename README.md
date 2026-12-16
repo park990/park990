@@ -1,208 +1,125 @@
-<!-- HEADER -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1FFCE,100:FAFFD1,100:0EA5E9&height=200&section=header&text=Jaeyoon%20Park&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%"/>
-
-<a href="https://github.com/park990">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=AI%2FNLP+Engineer+%26+Full-Stack+Developer;Python+%E2%80%A2+Java+%E2%80%A2+TypeScript+%E2%80%A2+Dart" alt="Typing SVG"/>
-</a>
-
-<p>
-  <a href="mailto:rhkgkrwk2008@naver.com">
-    <img src="https://img.shields.io/badge/Naver%20Mail-03C75A?style=for-the-badge&logo=naver&logoColor=white"/>
-  </a>
-  <a href="https://huggingface.co/park990">
-    <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  </a>
-  <a href="https://github.com/park990">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/park990/park990/main/profile-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/park990/park990/main/profile-banner-light.svg">
+  <img alt="박재윤 Jaeyoon Park, AI Engineer. 공공 자료와 문서를 데이터셋으로 만들고 모델과 LLM 리포트를 실험으로 검증합니다." src="https://raw.githubusercontent.com/park990/park990/main/profile-banner-light.svg" width="100%">
+</picture>
 
 <br>
 
-## 🧭 Currently
+공공 자료와 문서를 데이터셋으로 만들고, 그 위에 올린 모델과 LLM 리포트가 맞는지 실험으로 다시 확인해 왔습니다. 항공산업공학을 전공하고 Java 풀스택 과정 1,040시간과 자연어처리 과정 343시간을 거쳐 개발로 옮겨 왔습니다. 아래에는 고친 뒤에 내려간 숫자도 그대로 적었습니다.
 
-```yaml
-🏙 재개발 스캐너    : 서울 재개발 분석 서비스 — 사이드 프로젝트, 1인 개발 (비공개 저장소)
-🤗 HuggingFace     : park990/text2graph-docred-atlop — DocRED ATLOP+DREEAM 공개
-```
+<a href="mailto:rhkgkrwk2008@naver.com">rhkgkrwk2008@naver.com</a> &nbsp;|&nbsp; <a href="https://huggingface.co/park990">Hugging Face</a> &nbsp;|&nbsp; <a href="https://github.com/2026-StructVerify-Lab/structverify/commits?author=park990">StructVerify-Lab에 남긴 커밋</a>
 
-<br>
-
-## 🛠️ Tech Stack
+## 프로젝트
 
 <table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI / NLP</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-      <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NCP%20HCX-03C75A?style=flat-square&logo=naver&logoColor=white"/>
-      <img src="https://img.shields.io/badge/RAG-4B0082?style=flat-square"/>
-      <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
-      <img src="https://img.shields.io/badge/WebSocket(STOMP)-010101?style=flat-square&logo=socket.io&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Riverpod-0468D7?style=flat-square&logo=flutter&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Database</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>DevOps</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-      <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/>
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-    </td>
-  </tr>
+<tr>
+<th width="27%" align="left">프로젝트</th>
+<th align="left">한 일과 결과</th>
+</tr>
+<tr>
+<td valign="top">
+<b>재개발 스캐너</b><br>
+<sub>서울 재개발 분석 서비스<br>2026.06 ~ 현재<br>1인 개발, 사이드 프로젝트<br>중소벤처기업부 창업 오디션<br>1라운드 선정(경쟁률 14:1)<br>저장소 비공개</sub>
+</td>
+<td valign="top">
+<ul>
+<li>서울 필지 약 <b>90만 개</b>의 공공 자료를 모아 지표와 점수 모델, LLM 리포트, 지도 화면, 웹 배포까지 혼자 만들었고 지금은 초대제 베타입니다.</li>
+<li>정답이 새던 지표를 찾아 라벨을 새로 만들고 다시 학습했습니다. 같은 493,221필지의 PR-AUC가 <b>0.3426에서 0.1453</b>으로 내려갔고, 이 값을 새 기준으로 삼았습니다.</li>
+<li>리포트의 숫자와 표는 코드가 정하고 LLM은 문장만 씁니다. 자동 검사를 통과한 리포트에서 빈 절 <b>23개</b>를 직접 찾아 검사를 고쳤습니다.</li>
+<li>오케스트레이터와 하위 에이전트, 감사 에이전트로 역할을 나눠 개발합니다. 커밋 5,609개 가운데 93.6%에 AI 공동 작성 표시가 있습니다.</li>
+</ul>
+<code>Python</code> <code>XGBoost</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>Claude&nbsp;API</code> <code>Claude&nbsp;Code</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b><a href="https://github.com/2026-StructVerify-Lab/structverify">StructVerify-Lab</a></b><br>
+<sub>공공 통계 기반 수치 검증 플랫폼<br>Clabi, 2026.04 ~ 2026.08<br>4인 팀<br>멋쟁이사자처럼 NLP 과정<br>6팀 중 최우수상<br><a href="https://github.com/2026-StructVerify-Lab/structverify/commits?author=park990">내 커밋 109개</a></sub>
+</td>
+<td valign="top">
+<ul>
+<li>기사 속 수치 주장을 KOSIS 공식 통계와 대조하는 플랫폼에서 검색과 통계표 선택, 수치 판정을 맡았습니다. 데이터 레이어와 검증 병렬화, LLM 클라이언트 안정화까지 8개 모듈입니다.</li>
+<li>통계표 <b>262,783건</b>에 1024차원 임베딩을 붙여 적재하고, 키워드와 임베딩을 섞은 하이브리드 검색과 매칭 필터를 만들었습니다.</li>
+<li>프레임워크 없이 팀이 직접 짠 ReAct 에이전트에서 검증 구간을 동시 3개로 병렬화했고, 429 응답은 간격을 늘려 다시 시도하게 했습니다.</li>
+<li>맞고 틀림은 LLM이 정하지 않습니다. 수치 판정은 코드로 고정했습니다.</li>
+</ul>
+<details>
+<summary>나머지 한 일</summary>
+<ul>
+<li>초기 baseline 파이프라인 구현 (<code>tools/factcheck_test</code> v3부터 v7)</li>
+<li>EAV와 parent_path 계층 구조로 도메인에 묶이지 않는 스키마 설계 (4테이블)</li>
+<li>표 매칭 필터 네 가지: 국제기구, 장래추계, 해외 지역, 세부 대상</li>
+<li>추출 프롬프트에 예보와 전망, 순위만 말한 표현, 외국 기관 수치는 뽑지 않는 기준을 넣고, 같은 테스트 문장에서 주장이 9개에서 5개가 된 것을 확인</li>
+<li>GitHub Actions로 AWS EC2에 배포(nginx, pm2), 프런트가 밖에서 열리지 않던 문제를 nginx와 환경 변수 설정에서 수정</li>
+</ul>
+</details>
+<code>NCP&nbsp;HyperCLOVA&nbsp;X</code> <code>Pydantic</code> <code>PostgreSQL</code> <code>pgvector</code> <code>FastAPI</code> <code>Docker</code> <code>AWS&nbsp;EC2</code> <code>GitHub&nbsp;Actions</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<b><a href="https://github.com/yeseul-kim01/2026-Text2Graph">Text2Graph</a></b><br>
+<sub>문서 수준 관계 추출<br>2026.04, 4인 팀<br>Stage 2(ATLOP + DREEAM)<br>학습과 평가 담당<br><a href="https://huggingface.co/park990/text2graph-docred-atlop">모델 카드</a></sub>
+</td>
+<td valign="top">
+<ul>
+<li>DocRED 관계 추출에서 팀 코드를 ATLOP 논문의 정의와 대조해 두 곳을 고쳤습니다. BCE 손실을 임계값 클래스 기준의 순위 손실로 바꿨고, 0.5로 자르던 평가를 모델이 배운 임계값으로 고쳤습니다.</li>
+<li>평가를 고친 뒤 같은 가중치의 Dev F1이 <b>56.64%에서 60.71%</b>가 됐습니다. 모델이 나아진 몫이 아니라 잘못 매기던 점수가 바로잡힌 몫입니다.</li>
+<li>손실을 바꿔 처음부터 다시 학습한 V2는 59.25%로, 다시 잰 V1보다 1.46%p 낮습니다. 세 값 모두 모델 카드에 공개했습니다.</li>
+<li>Dev 998개 문서에서 뽑은 관계 10,494개를 NetworkX 그래프로 확인했습니다. 관계별로 보면 글에 명시된 관계는 80%에서 90%, 상식으로 추론해야 하는 관계는 0%에서 12.5%였습니다.</li>
+</ul>
+<code>PyTorch</code> <code>Hugging&nbsp;Face</code> <code>BERT</code> <code>NetworkX</code>
+</td>
+</tr>
 </table>
 
-<br>
+## 그 밖의 작업
 
-## 🤖 AI Projects
+<table>
+<tr>
+<th width="27%" align="left">프로젝트</th>
+<th align="left">한 일</th>
+</tr>
+<tr>
+<td valign="top">
+<b><a href="https://github.com/ljhljh0703-cmd/Medical-Chatbot">의료 도메인 챗봇</a></b><br>
+<sub>RAG 기반 의학 질의응답<br>2026.04, 4인 팀</sub>
+</td>
+<td valign="top">의학 텍스트 3,447개를 약 27,000개 조각으로 나눠 검색해 답하는 RAG를 구성했습니다. 객관식 995문항 자동 평가를 만들어 RAG를 붙인 뒤 정답률이 65.4%에서 63.1%로 내려간 것을 찾았고, 질문과 무관한 문서가 검색 상위에 섞인 것이 원인이었습니다.</td>
+</tr>
+<tr>
+<td valign="top">
+<b>Booming</b><br>
+<sub>AI 대화 코칭 커뮤니티(모바일)<br>2025.11 ~ 2026.01, 2인 팀</sub>
+</td>
+<td valign="top">WebSocket(STOMP) 실시간 채팅 서버를 설계하고 Flutter Riverpod으로 모바일 화면을 만들었습니다. Spring Security와 JWT, Redis로 인증을 구축했고 Refresh Token은 flutter_secure_storage로 관리했습니다. 팀이 흩어져 중단했습니다.</td>
+</tr>
+<tr>
+<td valign="top">
+<b><a href="https://github.com/wlsksekf/hire-picker/tree/jaeyoon">HirePicker</a></b><br>
+<sub>구인구직 플랫폼(웹)<br>2025.10 ~ 2025.11, 5인 팀</sub>
+</td>
+<td valign="top">WebSocket(STOMP) 실시간 채팅과 JWT, Redis 인증을 적용했습니다. JS로 그려지는 채용 데이터는 Selenium으로 수집했고, Spring Boot와 Redis를 Docker Compose 한 네트워크로 묶었습니다.</td>
+</tr>
+<tr>
+<td valign="top">
+<b><a href="https://github.com/CodeGlove/-SIST-Project2-HighwayRestInfo/tree/jaeyoon">HighWay Guide</a></b><br>
+<sub>고속도로 통합정보 플랫폼<br>2025.07 ~ 2025.08, 5인 팀</sub>
+</td>
+<td valign="top">MVC Model 2의 Front Controller 구조를 설계해 구현했습니다. OAuth와 SMTP, BCrypt로 인증을 만들었고, Kakao Map API와 네이버 지오코딩 2차 재요청을 이은 파이프라인을 만들었습니다.</td>
+</tr>
+</table>
 
-### 🔬 [StructVerify-Lab](https://github.com/2026-StructVerify-Lab/structverify) &nbsp;·&nbsp; <sub>Clabi · 2026.04 ~ 08 · 4명 팀 · 멋쟁이사자처럼 NLP 과정 최우수상</sub>
+## 기술
 
-> 범용 수치 팩트체크 플랫폼 · 도메인에 관계없이 문서 내 수치 주장을 LLM으로 추출하고 KOSIS 통계와 비교 판정
-
-- 담당: 데이터 레이어, runtime 검증 병렬화, LLM 클라이언트 안정화, 검증 판단 (8개 모듈)
-- 초기 baseline 파이프라인 구현 (`tools/factcheck_test` v3~v7)
-- **EAV+parent_path** 계층 구조 기반 도메인 비의존적 스키마 설계 (4테이블)
-- **KOSIS 262,783건** 카탈로그 적재 + 표 매칭 필터 4종 (국제기구 · 장래추계 · 해외 지역 · 세부 대상)
-- runtime 검증 병렬화 (`asyncio.gather` + Semaphore 3), HCX 429 지수 백오프
-- 수치 판정은 verifier의 결정론적 코드로 고정 — 맞고 틀림은 LLM이 정하지 않음
-- GitHub Actions CI/CD + AWS EC2 (nginx + pm2) 배포 · [내 커밋 보기](https://github.com/2026-StructVerify-Lab/structverify/commits?author=park990)
-
-`NCP HCX` &nbsp;·&nbsp; `Pydantic` &nbsp;·&nbsp; `PostgreSQL+pgvector` &nbsp;·&nbsp; `Docker` &nbsp;·&nbsp; `AWS EC2`
-
-<br>
-
-### 🧠 [Text2Graph](https://github.com/yeseul-kim01/2026-Text2Graph) &nbsp;·&nbsp; <sub>2026.04 · 4명 팀 · Stage 2 (ATLOP + DREEAM) 담당</sub>
-
-> Document-level Relation Extraction — DocRED 데이터셋 기반 ATLOP+DREEAM 학습  
-> 🤗 **모델 공개**: [park990/text2graph-docred-atlop](https://huggingface.co/park990/text2graph-docred-atlop)
-
-- 구현 오류 두 곳 수정 — **Dev F1 56.64% (V1 처음 평가) → 60.71% (같은 가중치, 평가 수정 후) → 59.25% (V2 재학습)**
-  - 평가 단계에서 학습된 **Adaptive Threshold가 무시되던 버그** 수정 → 같은 V1 가중치의 F1이 56.64%에서 60.71%로 (+4.07%p, 모델이 나아진 몫이 아니라 잘못 매기던 점수가 바로잡힌 몫)
-  - ATLOP Loss 구현 오류 수정 (BCE+concat → 논문 원본 Ranking Loss) 후 처음부터 다시 학습한 V2는 59.25% (처음 기록보다 +2.61%p, 고친 평가로 다시 잰 V1보다 -1.46%p)
-- dev 998개 문서 추론 → 10,494개 triple 생성, NetworkX 기반 KG 시각화
-- 관계별 정성 분석 — 명시적 관계 80\~90% vs 상식 추론 관계 0\~12.5%
-
-`PyTorch` &nbsp;·&nbsp; `BERT-base` &nbsp;·&nbsp; `ATLOP` &nbsp;·&nbsp; `DREEAM` &nbsp;·&nbsp; `NetworkX`
-
-<br>
-
-## 💻 Full-Stack Projects
-
-### 📱 Booming &nbsp;·&nbsp; <sub>2025.11 ~ 2026.01 · 2명 팀 · 팀이 흩어져 중단</sub>
-
-> AI 대화 코칭 커뮤니티 (모바일 풀스택)
-
-- WebSocket(STOMP) 실시간 채팅 서버 설계 및 Flutter Riverpod 기반 모바일 UI/UX 구현
-- Spring Security+JWT+Redis 인증 시스템 **설계/구축**
-- `flutter_secure_storage` 기반 Refresh Token 관리
-
-`Flutter+Riverpod` &nbsp;·&nbsp; `Spring Boot+JPA` &nbsp;·&nbsp; `WebSocket(STOMP)` &nbsp;·&nbsp; `JWT+Redis`
-
-<br>
-
-### 💼 [HirePicker](https://github.com/wlsksekf/hire-picker/tree/jaeyoon) &nbsp;·&nbsp; <sub>2025.10 ~ 11 · 5명 팀</sub>
-
-> 구인구직 플랫폼 (웹 풀스택)
-
-- WebSocket(STOMP) 실시간 채팅 + JWT+Redis 인증 시스템 적용 및 학습
-- Selenium 기반 동적 크롤링 — JS 렌더링 채용 데이터 수집
-- Docker Compose로 Spring Boot+Redis 단일 네트워크 통합
-
-`Next.js` &nbsp;·&nbsp; `Spring Boot+JPA` &nbsp;·&nbsp; `JWT+Redis` &nbsp;·&nbsp; `Docker Compose` &nbsp;·&nbsp; `Selenium`
-
-<br>
-
-### 🛣 [HighWay Guide](https://github.com/CodeGlove/-SIST-Project2-HighwayRestInfo/tree/jaeyoon) &nbsp;·&nbsp; <sub>2025.07 ~ 08 · 5명 팀</sub>
-
-> 고속도로 통합정보 플랫폼
-
-- **MVC Model 2 Front Controller** 아키텍처 설계 및 구현
-- OAuth+SMTP+BCrypt 인증 시스템 구축
-- Kakao Map API + 네이버 지오코딩 2차 재요청 파이프라인
-
-`JSP+AJAX` &nbsp;·&nbsp; `Java Servlet(MVC2)` &nbsp;·&nbsp; `MyBatis` &nbsp;·&nbsp; `Kakao/Naver API`
-
-<br>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=park990&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" height="170"/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=park990&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="170"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=park990&hide_border=true&theme=tokyonight" height="170"/>
-</div>
-
-<br>
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=park990&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-</div>
-
-<br>
-
-<!-- FOOTER -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A1FFCE,100:FAFFD1&customColorList=12,20,30&height=120&section=footer" width="100%"/>
-
-<i>"이전 프로젝트의 한계를 다음 프로젝트의 의사결정 근거로 연결하는 학습 사이클"</i>
-
-</div>
+<table>
+<tr><th width="27%" align="left">분야</th><th align="left">쓴 것</th></tr>
+<tr><td>AI, NLP</td><td>PyTorch, Hugging Face, XGBoost, RAG, ChromaDB, FAISS, pgvector, NCP HyperCLOVA X, Claude API</td></tr>
+<tr><td>언어</td><td>Python, Java, JavaScript, TypeScript, Dart</td></tr>
+<tr><td>백엔드</td><td>FastAPI, Pydantic, Spring Boot, Spring Security, JPA, WebSocket(STOMP), JWT</td></tr>
+<tr><td>프런트</td><td>React, Next.js, Flutter, Riverpod</td></tr>
+<tr><td>데이터베이스</td><td>PostgreSQL, pgvector, MySQL, Redis</td></tr>
+<tr><td>배포</td><td>Docker, GitHub Actions, AWS EC2, Nginx, PM2</td></tr>
+<tr><td>개발 방식</td><td>Claude Code로 개발하고 Codex로 검수</td></tr>
+</table>
