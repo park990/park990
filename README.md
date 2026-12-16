@@ -7,8 +7,8 @@
 </a>
 
 <p>
-  <a href="mailto:rhkgkrwk2008@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:rhkgkrwk2008@naver.com">
+    <img src="https://img.shields.io/badge/Naver%20Mail-03C75A?style=for-the-badge&logo=naver&logoColor=white"/>
   </a>
   <a href="https://huggingface.co/park990">
     <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
@@ -26,7 +26,7 @@
 
 ```yaml
 🏙 재개발 스캐너    : 서울 재개발 분석 서비스 — 사이드 프로젝트, 1인 개발 (비공개 저장소)
-🤗 HuggingFace     : park990/hihi_model — DocRED ATLOP+DREEAM 공개
+🤗 HuggingFace     : park990/text2graph-docred-atlop — DocRED ATLOP+DREEAM 공개
 ```
 
 <br>
@@ -117,7 +117,7 @@
 - **EAV+parent_path** 계층 구조 기반 도메인 비의존적 스키마 설계 (4테이블)
 - **KOSIS 262,783건** 카탈로그 적재 + 표 매칭 필터 4종 (국제기구 · 장래추계 · 해외 지역 · 세부 대상)
 - runtime 검증 병렬화 (`asyncio.gather` + Semaphore 3), HCX 429 지수 백오프
-- 수치 판정은 verifier의 결정론적 코드로 고정, LLM은 설명만
+- 수치 판정은 verifier의 결정론적 코드로 고정 — 맞고 틀림은 LLM이 정하지 않음
 - GitHub Actions CI/CD + AWS EC2 (nginx + pm2) 배포 · [내 커밋 보기](https://github.com/2026-StructVerify-Lab/structverify/commits?author=park990)
 
 `NCP HCX` &nbsp;·&nbsp; `Pydantic` &nbsp;·&nbsp; `PostgreSQL+pgvector` &nbsp;·&nbsp; `Docker` &nbsp;·&nbsp; `AWS EC2`
@@ -127,11 +127,11 @@
 ### 🧠 [Text2Graph](https://github.com/yeseul-kim01/2026-Text2Graph) &nbsp;·&nbsp; <sub>2026.04 · 4명 팀 · Stage 2 (ATLOP + DREEAM) 담당</sub>
 
 > Document-level Relation Extraction — DocRED 데이터셋 기반 ATLOP+DREEAM 학습  
-> 🤗 **모델 공개**: [park990/hihi_model](https://huggingface.co/park990/hihi_model)
+> 🤗 **모델 공개**: [park990/text2graph-docred-atlop](https://huggingface.co/park990/text2graph-docred-atlop)
 
-- 구현 오류 두 곳 수정 → **Dev F1 56.64% → 59.25% (+2.61pt)**
-  - 평가 단계에서 학습된 **Adaptive Threshold가 무시되던 버그** 수정
-  - ATLOP Loss 구현 오류 수정 (BCE+concat → 논문 원본 Ranking Loss)
+- 구현 오류 두 곳 수정 — **Dev F1 56.64% (V1 처음 평가) → 60.71% (같은 가중치, 평가 수정 후) → 59.25% (V2 재학습)**
+  - 평가 단계에서 학습된 **Adaptive Threshold가 무시되던 버그** 수정 → 같은 V1 가중치의 F1이 56.64%에서 60.71%로 (+4.07%p, 모델이 나아진 몫이 아니라 잘못 매기던 점수가 바로잡힌 몫)
+  - ATLOP Loss 구현 오류 수정 (BCE+concat → 논문 원본 Ranking Loss) 후 처음부터 다시 학습한 V2는 59.25% (처음 기록보다 +2.61%p, 고친 평가로 다시 잰 V1보다 -1.46%p)
 - dev 998개 문서 추론 → 10,494개 triple 생성, NetworkX 기반 KG 시각화
 - 관계별 정성 분석 — 명시적 관계 80\~90% vs 상식 추론 관계 0\~12.5%
 
