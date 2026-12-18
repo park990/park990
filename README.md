@@ -49,6 +49,7 @@
 <ul>
 <li>초기 baseline 파이프라인 구현 (<code>tools/factcheck_test</code> v3부터 v7)</li>
 <li>EAV와 parent_path 계층 구조로 도메인에 묶이지 않는 스키마 설계 (4테이블)</li>
+<li>팀원마다 같은 DB 환경을 띄우도록 pgvector가 들어간 PostgreSQL 16을 Docker Compose로 구성하고, DB 연결과 테이블 생성 코드 작성</li>
 <li>표 매칭 필터 네 가지: 국제기구, 장래추계, 해외 지역, 세부 대상</li>
 <li>추출 프롬프트에 예보와 전망, 순위만 말한 표현, 외국 기관 수치는 뽑지 않는 기준을 넣고, 같은 테스트 문장에서 주장이 9개에서 5개가 된 것을 확인</li>
 <li>GitHub Actions로 AWS EC2에 배포(nginx, pm2), 프런트가 밖에서 열리지 않던 문제를 nginx와 환경 변수 설정에서 수정</li>
@@ -100,7 +101,7 @@
 <b><a href="https://github.com/wlsksekf/hire-picker/tree/jaeyoon">HirePicker</a></b><br>
 <sub>구인구직 플랫폼(웹)<br>2025.10 ~ 2025.11, 5인 팀</sub>
 </td>
-<td valign="top">WebSocket(STOMP) 실시간 채팅과 JWT, Redis 인증을 적용했습니다. JS로 그려지는 채용 데이터는 Selenium으로 수집했고, Spring Boot와 Redis를 Docker Compose 한 네트워크로 묶었습니다.</td>
+<td valign="top">WebSocket(STOMP) 실시간 채팅과 JWT, Redis 인증을 적용했습니다. JS로 그려지는 채용 데이터는 Selenium으로 수집했습니다.</td>
 </tr>
 <tr>
 <td valign="top">
