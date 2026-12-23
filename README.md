@@ -25,6 +25,7 @@
 <td valign="top">
 <ul>
 <li>서울 필지 약 <b>90만 개</b>의 공공 자료로 모델 두 개를 학습하고, LLM 리포트와 지도 화면, 웹 배포까지 이어 만들었습니다. 지금은 초대제 베타입니다.</li>
+<li>고시문 3,409쪽에서 값이 적힌 쪽을 찾는 검색을 만들었습니다. 만들 때 쓰지 않은 구역의 90문항에서 첫 결과가 맞은 것이 낱말 검색 <b>18개</b>에서 <b>76개</b>로 늘었습니다. 서비스에는 아직 붙이지 않았습니다.</li>
 <li>주변 어디까지 같이 묶일지 그리는 모델은 첫 판이 이웃 블록만 더한 단순한 방법보다 못했습니다(IoU 0.20, 단순 0.35). 학습 단위를 필지 쌍에서 블록으로 바꿔 <b>0.53</b>(단순 0.35)으로 올렸고, 잘못된 정답을 뺀 지금 판은 95곳에서 <b>0.58</b>(단순 0.38)입니다. 미리 정한 합격선 0.60에는 못 미쳐, 경계를 맞힌다고 하지 않고 가능성을 네 단계 색과 출발선으로 보여 줍니다.</li>
 <li>법정 요건 계산은 행정청이 노후와 양호를 직접 판정한 건물 560동과 견줘 <b>549동</b>이 같았고, 노후인데 놓친 건물은 없었습니다. 어긋난 11동은 모두 기준 햇수를 막 넘긴 건물이었습니다.</li>
 <li>건물 유무만 봐도 답이 보이던 라벨을 새로 만들고 다시 학습했습니다. 같은 평가셋 493,221필지의 PR-AUC가 <b>0.3426에서 0.1453</b>으로 내려갔고, 이 값을 새 기준으로 삼았습니다.</li>
@@ -95,23 +96,23 @@
 <tr>
 <td valign="top">
 <b><a href="https://github.com/park990/teamJ">Booming</a></b><br>
-<sub>AI 대화 코칭 커뮤니티(모바일)<br>2025.11 ~ 2026.01, 3인 팀</sub>
+<sub>모임과 1:1 대화 커뮤니티(모바일)<br>2025.11 ~ 2026.01, 3인 팀</sub>
 </td>
 <td valign="top">카카오 로그인과 토큰 재발급, 게시판의 REST API를 Spring Boot로 만들고 Flutter 화면까지 이었습니다. 토큰을 새로 낼 때마다 리프레시 토큰도 함께 바꾸고, Redis에 둔 값과 다르면 거절합니다.</td>
 </tr>
 <tr>
 <td valign="top">
 <b><a href="https://github.com/wlsksekf/hire-picker/tree/jaeyoon">HirePicker</a></b><br>
-<sub>구인구직 플랫폼(웹)<br>2025.10 ~ 2025.11, 5인 팀</sub>
+<sub>채용 공고 검색 서비스(웹)<br>2025.10 ~ 2025.11, 5인 팀</sub>
 </td>
-<td valign="top">WebSocket(STOMP) 실시간 채팅과 JWT, Redis 인증을 적용했습니다. JS로 그려지는 채용 데이터는 Selenium으로 수집했습니다.</td>
+<td valign="top">공고 검색과 즐겨찾기, 고객 문의와 답변 API, 실시간 채팅을 만들었습니다. 채팅은 메시지를 DB에 저장한 뒤 Redis로 발행하고, 구독한 서버가 WebSocket(STOMP)으로 방에 보냅니다.</td>
 </tr>
 <tr>
 <td valign="top">
 <b><a href="https://github.com/CodeGlove/-SIST-Project2-HighwayRestInfo/tree/jaeyoon">HighWay Guide</a></b><br>
 <sub>고속도로 통합정보 플랫폼<br>2025.07 ~ 2025.08, 5인 팀</sub>
 </td>
-<td valign="top">MVC Model 2의 Front Controller 구조를 설계해 구현했습니다. OAuth와 SMTP, BCrypt로 인증을 만들었고, Kakao Map API와 네이버 지오코딩 2차 재요청을 이은 파이프라인을 만들었습니다.</td>
+<td valign="top">첫 팀 프로젝트로, Spring 없이 JSP와 Servlet, MyBatis로 짰습니다. BCrypt를 쓴 회원가입과 이메일 인증, 네이버와 카카오 로그인, 회원 정보 수정과 탈퇴, 휴게소 즐겨찾기를 만들었습니다.</td>
 </tr>
 </table>
 
