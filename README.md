@@ -8,7 +8,7 @@
 
 공공 자료와 문서를 데이터셋으로 만들고, 그 위에 올린 모델과 LLM 리포트가 맞는지 실험으로 다시 확인해 왔습니다. 항공산업공학을 전공하고 Java 풀스택 과정 1,040시간과 자연어처리 과정 343시간을 거쳐 개발로 옮겨 왔습니다. 아래에는 고친 뒤에 내려간 숫자도 그대로 적었습니다.
 
-<a href="mailto:rhkgkrwk2008@naver.com">rhkgkrwk2008@naver.com</a> &nbsp;|&nbsp; <a href="https://huggingface.co/park990">Hugging Face</a> &nbsp;|&nbsp; <a href="https://github.com/2026-StructVerify-Lab/structverify/commits?author=park990">StructVerify-Lab에 남긴 커밋</a>
+<a href="mailto:rhkgkrwk2008@naver.com">rhkgkrwk2008@naver.com</a> &nbsp;|&nbsp; <a href="https://huggingface.co/park990">Hugging Face</a> &nbsp;|&nbsp; <a href="https://github.com/2026-StructVerify-Lab/structverify">StructVerify-Lab 저장소</a>
 
 ## 프로젝트
 
@@ -25,11 +25,12 @@
 <td valign="top">
 <ul>
 <li>서울 필지 약 <b>90만 개</b>의 공공 자료로 모델 두 개를 학습하고, LLM 리포트와 지도 화면, 웹 배포까지 이어 만들었습니다. 지금은 초대제 베타입니다.</li>
-<li>주변 어디까지 같이 묶일지 그리는 모델은 첫 판이 이웃 블록만 더한 단순한 방법보다 못했습니다(IoU 0.20, 단순 0.35). 학습 단위를 블록으로 바꾸고 잘못된 정답을 빼 <b>0.58</b>(단순 0.38)로 올렸습니다. 미리 정한 합격선 0.60에는 못 미쳐, 경계를 맞힌다고 하지 않고 가능성을 색으로만 보여 줍니다.</li>
+<li>주변 어디까지 같이 묶일지 그리는 모델은 첫 판이 이웃 블록만 더한 단순한 방법보다 못했습니다(IoU 0.20, 단순 0.35). 학습 단위를 필지 쌍에서 블록으로 바꿔 <b>0.53</b>(단순 0.35)으로 올렸고, 잘못된 정답을 뺀 지금 판은 95곳에서 <b>0.58</b>(단순 0.38)입니다. 미리 정한 합격선 0.60에는 못 미쳐, 경계를 맞힌다고 하지 않고 가능성을 네 단계 색과 출발선으로 보여 줍니다.</li>
+<li>법정 요건 계산은 행정청이 노후와 양호를 직접 판정한 건물 560동과 견줬습니다. 조사한 때를 기준으로 세자 <b>559동</b>이 같았고, 노후인데 놓친 건물은 없었습니다.</li>
 <li>건물 유무만 봐도 답이 보이던 라벨을 새로 만들고 다시 학습했습니다. 같은 평가셋 493,221필지의 PR-AUC가 <b>0.3426에서 0.1453</b>으로 내려갔고, 이 값을 새 기준으로 삼았습니다.</li>
 <li>리포트의 숫자와 표는 코드가 정하고 LLM은 문장만 씁니다. 자동 검사를 통과한 리포트에서 빈 절 <b>23개</b>를 직접 찾아 검사를 고쳤습니다.</li>
 <li>규칙을 더한 뒤 느려진 모델 API(p95 94ms에서 195ms)를 같은 요청 2,000건으로 재서 <b>95ms</b>로 되돌렸습니다. 한도를 넘긴 DB 전송량은 요청 기록에서 원인을 찾아, 화면이 한 번에 읽는 양을 19.5MB에서 <b>0.15MB</b>로 줄였습니다.</li>
-<li>오케스트레이터와 하위 에이전트, 감사 에이전트로 역할을 나눠 개발합니다. 커밋 5,609개 가운데 93.6%에 AI 공동 작성 표시가 있습니다.</li>
+<li>일을 나누는 오케스트레이터와 결과를 다시 재는 감사 에이전트를 따로 두고 개발합니다. 되풀이되는 실수는 훅으로 옮겨 도구를 부르기 전에 막습니다.</li>
 </ul>
 <code>Python</code> <code>XGBoost</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>Claude&nbsp;API</code> <code>Claude&nbsp;Code</code>
 </td>
@@ -37,13 +38,13 @@
 <tr>
 <td valign="top">
 <b><a href="https://github.com/2026-StructVerify-Lab/structverify">StructVerify-Lab</a></b><br>
-<sub>공공 통계 기반 수치 검증 플랫폼<br>Clabi, 2026.04 ~ 2026.08<br>4인 팀<br>멋쟁이사자처럼 NLP 과정<br>6팀 중 최우수상<br><a href="https://github.com/2026-StructVerify-Lab/structverify/commits?author=park990">내 커밋 109개</a></sub>
+<sub>공공 통계 기반 수치 검증 플랫폼<br>Clabi, 2026.04 ~ 2026.08<br>4인 팀<br>멋쟁이사자처럼 NLP 과정<br>6팀 중 최우수상</sub>
 </td>
 <td valign="top">
 <ul>
-<li>기사 속 수치 주장을 KOSIS 공식 통계와 대조하는 플랫폼에서 검색과 통계표 선택, 수치 판정을 맡았습니다. 데이터 레이어와 검증 병렬화, LLM 클라이언트 안정화까지 8개 모듈입니다.</li>
+<li>기사 속 수치 주장을 KOSIS 공식 통계와 대조하는 플랫폼입니다. 통계표 적재와 검색, 통계표를 거르는 규칙, 판정 규칙 시험, LLM 호출 기록과 조회 API, 배포를 만들었습니다.</li>
 <li>통계표 <b>262,783건</b>에 1024차원 임베딩을 붙여 적재하고, 키워드와 임베딩을 섞은 하이브리드 검색과 매칭 필터를 만들었습니다.</li>
-<li>프레임워크 없이 직접 짠 ReAct 에이전트에서 검증 구간을 동시 3개로 병렬화했고, 429 응답은 간격을 늘려 다시 시도하게 했습니다.</li>
+<li>프레임워크 없이 짠 ReAct 에이전트에서 주장을 한 번에 세 개까지 함께 검증하게 했고, 429 응답은 간격을 늘려 다시 시도하게 했습니다.</li>
 <li>수치를 단위와 연도, 허용 오차로 비교하는 판정 규칙을 만들었고, 이 규칙은 서비스의 코드 판정 엔진에 들어갔습니다.</li>
 </ul>
 <details>
